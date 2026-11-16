@@ -3,3 +3,8 @@
 .AppleDouble
 /CMakeUserPresets.json
 
+.vscode/
+
+build/
+
+*.log
