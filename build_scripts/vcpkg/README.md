@@ -32,6 +32,8 @@ The result goes into `/data/tools/USD/pixar` (override with `USD_TOOLS_DIR`):
 ## Files
 
 - `vcpkg.json`: the dependency manifest. `builtin-baseline` is the same as Lila's, so both use the same port versions and tarballs.
+- `ports/opensubdiv`: overlay port at OpenSubdiv 3.6.1. USD v26.11 requires 3.6 or later, and the registry still has 3.5.0.
+  Remove it once the registry catches up.
 - `triplets/x64-linux-usd*.cmake`: shared libraries, release-only builds.
 - `toolchains/linux-clang.cmake`: the Clang toolchain chainloaded by the `linux-clang` preset.
 - `cmake/defaults/Packages.cmake`: without `VULKAN_SDK`, Vulkan and shaderc come from the packages (`unofficial-shaderc`).
