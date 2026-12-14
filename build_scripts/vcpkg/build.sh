@@ -125,6 +125,8 @@ export PXR_PLUGINPATH_NAME="\${usd_examples}/usdObj/resources:\${PXR_PLUGINPATH_
 export HD_PRMAN_MAX_SAMPLES=128
 export USDVIEW_ENABLE_MSAA=1
 
+export PXR_USDC_EMIT_DEPRECATION_WARNINGS=0
+
 export USD_EDITOR="usdmanager"
 export OCIO="/home/mesh/Documents/OpenColorIO/aces_1.0.3/config.ocio"
 
